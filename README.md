@@ -91,13 +91,6 @@ Key columns include:
 - KPI development and booking performance analysis.
 - Generating actionable business insights.
 
-## 🖼️ Dashboard Screenshots
-![Overall](images/1_overall.png)
-![Vehicle Type](images/2_vehicle_type.png)
-![Revenue](images/3_revenue.png)
-![Cancellation](images/4_cancellation.png)
-![Ratings](images/5_ratings.png)
-
 ## 👨‍💻 Author
 **Veeresh Sorale**
 Aspiring Data Analyst
